@@ -25,10 +25,10 @@
   
     
   
-  <meta name="description" content="Our new Neuron paper demonstrates a data-driven approach for controlling neural activity in a human visual cortical prosthesis, moving toward implants that adapt to the brain rather than relying on fixed stimulation recipes.">
+  <meta name="description" content="Our study in *Neuron* demonstrates how deep learning can improve control of neural activity in the human visual cortex, paving the way for bionic eyes that adapt to the brain rather than relying on fixed stimulation patterns.">
 
   
-  <link rel="alternate" hreflang="en-us" href="https://bionicvisionlab.org/news/2026-08-deep-learning-control-cortivis/">
+  <link rel="alternate" hreflang="en-us" href="https://bionicvisionlab.org/news/2026-11-bionic-ai-cortivis/">
 
   
 
@@ -107,7 +107,7 @@
   <link rel="icon" type="image/png" href="/img/icon.png">
   <link rel="apple-touch-icon" type="image/png" href="/img/icon-192.png">
 
-  <link rel="canonical" href="https://bionicvisionlab.org/news/2026-08-deep-learning-control-cortivis/">
+  <link rel="canonical" href="https://bionicvisionlab.org/news/2026-11-bionic-ai-cortivis/">
 
   
   
@@ -121,14 +121,14 @@
   <meta property="twitter:creator" content="@bionicvisionlab">
   
   <meta property="og:site_name" content="Bionic Vision Lab">
-  <meta property="og:url" content="https://bionicvisionlab.org/news/2026-08-deep-learning-control-cortivis/">
+  <meta property="og:url" content="https://bionicvisionlab.org/news/2026-11-bionic-ai-cortivis/">
   <meta property="og:title" content="Deep learning helps bionic eyes communicate with the brain | Bionic Vision Lab">
-  <meta property="og:description" content="Our new Neuron paper demonstrates a data-driven approach for controlling neural activity in a human visual cortical prosthesis, moving toward implants that adapt to the brain rather than relying on fixed stimulation recipes."><meta property="og:image" content="https://bionicvisionlab.org/news/2026-08-deep-learning-control-cortivis/featured.jpg">
-  <meta property="twitter:image" content="https://bionicvisionlab.org/news/2026-08-deep-learning-control-cortivis/featured.jpg"><meta property="og:locale" content="en-us">
+  <meta property="og:description" content="Our study in *Neuron* demonstrates how deep learning can improve control of neural activity in the human visual cortex, paving the way for bionic eyes that adapt to the brain rather than relying on fixed stimulation patterns."><meta property="og:image" content="https://bionicvisionlab.org/news/2026-11-bionic-ai-cortivis/featured.jpg">
+  <meta property="twitter:image" content="https://bionicvisionlab.org/news/2026-11-bionic-ai-cortivis/featured.jpg"><meta property="og:locale" content="en-us">
   
-  <meta property="article:published_time" content="2026-08-07T09:59:00&#43;00:00">
+  <meta property="article:published_time" content="2026-11-27T15:59:00&#43;00:00">
   
-  <meta property="article:modified_time" content="2026-08-07T09:59:00&#43;00:00">
+  <meta property="article:modified_time" content="2026-11-27T15:59:00&#43;00:00">
   
 
   
@@ -446,12 +446,25 @@
         
       </figure>
       
-      <p class="news-summary"><i>Our new Neuron paper demonstrates a data-driven approach for controlling neural activity in a human visual cortical prosthesis, moving toward implants that adapt to the brain rather than relying on fixed stimulation recipes.</i></p>
-      <p>Visual prostheses typically treat electrical stimulation as the input and perception as the output. But the brain is not a simple collection of pixels: electrodes interact, neural responses vary over time, and the same stimulation can produce different patterns of activity.</p>
-<p>In this study, researchers from UC Santa Barbara, ETH Zurich, and Miguel Hernández University used a bidirectional 96-channel cortical implant in a blind participant to record how the visual cortex responded to electrical stimulation. Deep-learning models trained on these recordings could then generate stimulation patterns that drove neural activity toward desired targets, often using less electrical current than conventional approaches.</p>
-<p>One result was particularly important: the neural activity actually evoked in the brain predicted the participant’s reported visual percepts substantially better than the stimulation parameters alone. This suggests a different framework for designing future bionic eyes: stimulation → neural response → perception, with the implant learning how an individual brain responds and adapting accordingly.</p>
-<p>The work, led by co-first authors Pehuén Moure, Jacob Granley, and Fabrizio Grani, was published in Neuron and has since been featured by UC Santa Barbara&rsquo;s <a href="https://news.ucsb.edu/2026/022739/deep-learning-refines-how-bionic-eyes-communicate-brain">The Current</a>, <a href="https://medicalxpress.com/news/2026-08-deep-refines-bionic-eyes-communicate.html">Medical Xpress</a>, <a href="https://www.openaccessgovernment.org/deep-learning-refines-how-bionic-eyes-communicate-with-the-brain/212990">Open Access Government</a>, and <a href="https://www.technology.org/2026/08/23/deep-learning-refines-how-bionic-eyes-communicate-with-the-brain/">Technology.org</a>.</p>
-<p>The study is part of our broader effort to develop model-driven visual prostheses that produce more predictable and useful artificial vision.</p>
+      <p class="news-summary"><i>Our study in <em>Neuron</em> demonstrates how deep learning can improve control of neural activity in the human visual cortex, paving the way for bionic eyes that adapt to the brain rather than relying on fixed stimulation patterns.</i></p>
+      <p>Imagine being able to restore enough vision to a blind person to help them find their way around an unfamiliar room, locate objects on a table, or recognize the person standing in front of them. This is the long-term goal of visual prostheses, often referred to as bionic eyes.</p>
+<p>One way to create artificial vision is to electrically stimulate the parts of the brain normally responsible for seeing. But getting the brain to produce meaningful visual experiences is remarkably difficult. Unlike pixels on a computer screen, stimulating individual electrodes does not reliably produce predictable spots of light. Electrodes interact, the brain&rsquo;s responses change over time, and simply adding more electrodes may not solve the problem.</p>
+<p>What if, instead of telling the brain how to respond, we could teach a bionic eye to understand how the brain responds?</p>
+<p>Together with our collaborators at ETH Zurich and Miguel Hernández University, we explored this idea using an experimental 96-channel brain implant in a blind participant. The implant allowed us not only to stimulate the visual cortex but also to record how the brain responded. We used these recordings to train deep-learning models that could design more effective stimulation patterns, often requiring less electrical current than conventional approaches.</p>
+<p>Perhaps our most important finding was that the activity we recorded from the brain was a much better predictor of what the participant actually saw than the stimulation settings alone.</p>
+<p>This opens up an interesting possibility: future bionic eyes could learn how each individual&rsquo;s brain responds to electrical stimulation and use that knowledge to create more predictable visual experiences. Rather than expecting the brain to adapt to the technology, we could design technology that adapts to the brain.</p>
+<p>We have not yet demonstrated the restoration of functional vision. But understanding how to communicate more effectively with the brain is an important step toward bionic eyes that make a meaningful difference in people&rsquo;s everyday lives.</p>
+<p>Our study, led by co-first authors Pehuén Moure, Jacob Granley, and Fabrizio Grani, was published in <em>Neuron</em> in August 2026.</p>
+<h2 id="selected-media-coverage">Selected media coverage</h2>
+<ul>
+<li>November 27, 2026 – <a href="https://www.foxnews.com/tech/ai-bionic-eye-breakthrough-restore-sight">Fox News</a></li>
+<li>November 18, 2026 – <a href="https://tech.yahoo.com/science/articles/ai-guided-brain-implant-learns-165507029.html">Yahoo Tech</a></li>
+<li>November 12, 2026 – <a href="https://www.sciencedaily.com/releases/2026/11/261110042553.htm">ScienceDaily</a></li>
+<li>August 23, 2026 – <a href="https://www.technology.org/2026/08/23/deep-learning-refines-how-bionic-eyes-communicate-with-the-brain/">Technology.org</a></li>
+<li>August 2026 – <a href="https://www.openaccessgovernment.org/deep-learning-refines-how-bionic-eyes-communicate-with-the-brain/212990">Open Access Government</a></li>
+<li>August 7, 2026 – <a href="https://medicalxpress.com/news/2026-08-deep-refines-bionic-eyes-communicate.html">Medical Xpress</a></li>
+<li>August 7, 2026 – <a href="https://news.ucsb.edu/2026/022739/deep-learning-refines-how-bionic-eyes-communicate-brain">UC Santa Barbara&rsquo;s The Current</a></li>
+</ul>
 
     </div>
   </div>

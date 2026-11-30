@@ -7,10 +7,37 @@
     <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator>
     <language>en-us</language>
     <copyright>&amp;copy; {year}</copyright>
-    <lastBuildDate>Wed, 07 Oct 2026 09:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 15:59:00 +0000</lastBuildDate>
     
 	    <atom:link href="https://bionicvisionlab.org/news/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>Deep learning helps bionic eyes communicate with the brain</title>
+      <link>https://bionicvisionlab.org/news/2026-11-bionic-ai-cortivis/</link>
+      <pubDate>Fri, 27 Nov 2026 15:59:00 +0000</pubDate>
+      
+      <guid>https://bionicvisionlab.org/news/2026-11-bionic-ai-cortivis/</guid>
+      <description>&lt;p&gt;Imagine being able to restore enough vision to a blind person to help them find their way around an unfamiliar room, locate objects on a table, or recognize the person standing in front of them. This is the long-term goal of visual prostheses, often referred to as bionic eyes.&lt;/p&gt;
+&lt;p&gt;One way to create artificial vision is to electrically stimulate the parts of the brain normally responsible for seeing. But getting the brain to produce meaningful visual experiences is remarkably difficult. Unlike pixels on a computer screen, stimulating individual electrodes does not reliably produce predictable spots of light. Electrodes interact, the brain&amp;rsquo;s responses change over time, and simply adding more electrodes may not solve the problem.&lt;/p&gt;
+&lt;p&gt;What if, instead of telling the brain how to respond, we could teach a bionic eye to understand how the brain responds?&lt;/p&gt;
+&lt;p&gt;Together with our collaborators at ETH Zurich and Miguel Hernández University, we explored this idea using an experimental 96-channel brain implant in a blind participant. The implant allowed us not only to stimulate the visual cortex but also to record how the brain responded. We used these recordings to train deep-learning models that could design more effective stimulation patterns, often requiring less electrical current than conventional approaches.&lt;/p&gt;
+&lt;p&gt;Perhaps our most important finding was that the activity we recorded from the brain was a much better predictor of what the participant actually saw than the stimulation settings alone.&lt;/p&gt;
+&lt;p&gt;This opens up an interesting possibility: future bionic eyes could learn how each individual&amp;rsquo;s brain responds to electrical stimulation and use that knowledge to create more predictable visual experiences. Rather than expecting the brain to adapt to the technology, we could design technology that adapts to the brain.&lt;/p&gt;
+&lt;p&gt;We have not yet demonstrated the restoration of functional vision. But understanding how to communicate more effectively with the brain is an important step toward bionic eyes that make a meaningful difference in people&amp;rsquo;s everyday lives.&lt;/p&gt;
+&lt;p&gt;Our study, led by co-first authors Pehuén Moure, Jacob Granley, and Fabrizio Grani, was published in &lt;em&gt;Neuron&lt;/em&gt; in August 2026.&lt;/p&gt;
+&lt;h2 id=&#34;selected-media-coverage&#34;&gt;Selected media coverage&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;November 27, 2026 – &lt;a href=&#34;https://www.foxnews.com/tech/ai-bionic-eye-breakthrough-restore-sight&#34;&gt;Fox News&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;November 18, 2026 – &lt;a href=&#34;https://tech.yahoo.com/science/articles/ai-guided-brain-implant-learns-165507029.html&#34;&gt;Yahoo Tech&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;November 12, 2026 – &lt;a href=&#34;https://www.sciencedaily.com/releases/2026/11/261110042553.htm&#34;&gt;ScienceDaily&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;August 23, 2026 – &lt;a href=&#34;https://www.technology.org/2026/08/23/deep-learning-refines-how-bionic-eyes-communicate-with-the-brain/&#34;&gt;Technology.org&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;August 2026 – &lt;a href=&#34;https://www.openaccessgovernment.org/deep-learning-refines-how-bionic-eyes-communicate-with-the-brain/212990&#34;&gt;Open Access Government&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;August 7, 2026 – &lt;a href=&#34;https://medicalxpress.com/news/2026-08-deep-refines-bionic-eyes-communicate.html&#34;&gt;Medical Xpress&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;August 7, 2026 – &lt;a href=&#34;https://news.ucsb.edu/2026/022739/deep-learning-refines-how-bionic-eyes-communicate-brain&#34;&gt;UC Santa Barbara&amp;rsquo;s The Current&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
     
     <item>
       <title>Varshney and Turkstra win ISMAR 2026 Best Paper Award</title>
@@ -34,20 +61,6 @@
 &lt;p&gt;Emily&amp;rsquo;s research explores how computational modeling can help guide the development of next-generation retinal prostheses. Her fellowship project focuses on a particularly ambitious goal: understanding how future implants might move beyond today&amp;rsquo;s limited prosthetic vision to provide richer visual information, including color.&lt;/p&gt;
 &lt;p&gt;The UC Noyce Graduate Student Fellowship supports interdisciplinary doctoral research in computational health, cybersecurity, and quantum information science. Each fellow receives up to $150,000 in research support over two years.&lt;/p&gt;
 &lt;p&gt;Read more about Emily and the inaugural class of Graduate Student Fellows from the UC Noyce Initiative: &lt;a href=&#34;https://ucnoyce.org/news/uc-noyce-initiative-names-inaugural-class-graduate-student-fellows&#34;&gt;https://ucnoyce.org/news/uc-noyce-initiative-names-inaugural-class-graduate-student-fellows&lt;/a&gt;.&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>Deep learning helps bionic eyes communicate with the brain</title>
-      <link>https://bionicvisionlab.org/news/2026-08-deep-learning-control-cortivis/</link>
-      <pubDate>Fri, 07 Aug 2026 09:59:00 +0000</pubDate>
-      
-      <guid>https://bionicvisionlab.org/news/2026-08-deep-learning-control-cortivis/</guid>
-      <description>&lt;p&gt;Visual prostheses typically treat electrical stimulation as the input and perception as the output. But the brain is not a simple collection of pixels: electrodes interact, neural responses vary over time, and the same stimulation can produce different patterns of activity.&lt;/p&gt;
-&lt;p&gt;In this study, researchers from UC Santa Barbara, ETH Zurich, and Miguel Hernández University used a bidirectional 96-channel cortical implant in a blind participant to record how the visual cortex responded to electrical stimulation. Deep-learning models trained on these recordings could then generate stimulation patterns that drove neural activity toward desired targets, often using less electrical current than conventional approaches.&lt;/p&gt;
-&lt;p&gt;One result was particularly important: the neural activity actually evoked in the brain predicted the participant’s reported visual percepts substantially better than the stimulation parameters alone. This suggests a different framework for designing future bionic eyes: stimulation → neural response → perception, with the implant learning how an individual brain responds and adapting accordingly.&lt;/p&gt;
-&lt;p&gt;The work, led by co-first authors Pehuén Moure, Jacob Granley, and Fabrizio Grani, was published in Neuron and has since been featured by UC Santa Barbara&amp;rsquo;s &lt;a href=&#34;https://news.ucsb.edu/2026/022739/deep-learning-refines-how-bionic-eyes-communicate-brain&#34;&gt;The Current&lt;/a&gt;, &lt;a href=&#34;https://medicalxpress.com/news/2026-08-deep-refines-bionic-eyes-communicate.html&#34;&gt;Medical Xpress&lt;/a&gt;, &lt;a href=&#34;https://www.openaccessgovernment.org/deep-learning-refines-how-bionic-eyes-communicate-with-the-brain/212990&#34;&gt;Open Access Government&lt;/a&gt;, and &lt;a href=&#34;https://www.technology.org/2026/08/23/deep-learning-refines-how-bionic-eyes-communicate-with-the-brain/&#34;&gt;Technology.org&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The study is part of our broader effort to develop model-driven visual prostheses that produce more predictable and useful artificial vision.&lt;/p&gt;
 </description>
     </item>
     
